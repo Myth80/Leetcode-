@@ -1,7 +1,7 @@
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
-        int cSum = 0 , mSum =0;
+        int cSum = 0 , mSum =INT_MIN;
         for(auto x : nums){
             cSum += x;
             mSum = max(mSum , cSum);
