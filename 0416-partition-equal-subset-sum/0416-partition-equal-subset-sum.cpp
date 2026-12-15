@@ -1,12 +1,11 @@
 class Solution {
 public:
     bool f(int idx , int target , vector<int>&nums , vector<vector<int>>&dp){
-        
+        if(idx ==0){
+            return nums[idx]==target;
+        }
         if(target == 0 ){
             return 1;
-        }
-        if(idx <0){
-            return 0;
         }
         if(dp[idx][target]!=-1){
             return dp[idx][target];
@@ -14,7 +13,7 @@ public:
         int pick = false;
         int notpick = f(idx-1,target , nums , dp);
         if(nums[idx]<=target){
-            pick = f(idx , target-nums[idx], nums, dp);
+            pick = f(idx-1 , target-nums[idx], nums, dp);
         }
         return dp[idx][target] = pick || notpick;
     }
