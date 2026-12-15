@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Myth80/Leetcode-/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Myth80/Leetcode-/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/Myth80/Leetcode-/tree/master/0740-delete-and-earn) |
+| [0746-min-cost-climbing-stairs](https://github.com/Myth80/Leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Myth80/Leetcode-/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/Myth80/Leetcode-/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Myth80/Leetcode-/tree/master/0875-koko-eating-bananas) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Myth80/Leetcode-/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Myth80/Leetcode-/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/Myth80/Leetcode-/tree/master/0740-delete-and-earn) |
+| [0746-min-cost-climbing-stairs](https://github.com/Myth80/Leetcode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/Myth80/Leetcode-/tree/master/0790-domino-and-tromino-tiling) |
 | [0877-stone-game](https://github.com/Myth80/Leetcode-/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/Myth80/Leetcode-/tree/master/0931-minimum-falling-path-sum) |
