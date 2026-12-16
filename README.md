@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Myth80/Leetcode-/tree/master/0115-distinct-subsequences) |
 | [0179-largest-number](https://github.com/Myth80/Leetcode-/tree/master/0179-largest-number) |
 | [0856-score-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/0856-score-of-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Myth80/Leetcode-/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Myth80/Leetcode-/tree/master/1202-smallest-string-with-swaps) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Myth80/Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0739-daily-temperatures](https://github.com/Myth80/Leetcode-/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/0856-score-of-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Myth80/Leetcode-/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Myth80/Leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Myth80/Leetcode-/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Myth80/Leetcode-/tree/master/0022-generate-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/0856-score-of-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Myth80/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Knapsack Problem
 |  |
