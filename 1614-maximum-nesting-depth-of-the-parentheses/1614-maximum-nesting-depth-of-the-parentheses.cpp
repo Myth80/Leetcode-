@@ -1,18 +1,17 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int d = 0;
-        int md =0;
+        int len =0 , mL = 0;
         for(auto x : s){
-            if(x == '('){
-                d++;
-                md = max(md , d);
-            }else if(x == ')'){
-                d--;
+            if(x =='('){
+                len++;
+                mL = max(len , mL);
+            }else if(x==')'){
+                len--;
             }else{
                 continue;
             }
         }
-        return md;
+        return mL;
     }
 };
