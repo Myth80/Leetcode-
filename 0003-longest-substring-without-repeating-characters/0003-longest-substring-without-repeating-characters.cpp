@@ -1,19 +1,19 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        int l= 0 , r= 0 , n = s.length();
-        unordered_set<char>s1;
-        int count =0;
-        while(r<s.length()){
-            if(s1.find(s[r]) == s1.end()){
-                count = max(count , r - l + 1);
-                s1.insert(s[r]);
-                r++;
+        unordered_set <char> s1;
+        int len = 0 , right=0, left =0;
+        while(right < s.length()){
+            if(s1.find(s[right])==s1.end()){
+                s1.insert(s[right]);
+                len = max(len , right - left + 1);
+                right++;
             }else{
-                s1.erase(s[l]);
-                l++;
+                s1.erase(s[left]);
+                left++;
+
             }
         }
-        return count;
+        return len;
     }
 };
