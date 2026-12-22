@@ -1,24 +1,25 @@
 class Solution {
 public:
-    int f(vector<int>& nums , int mid){
-        int sum =0 , count =1;
-        for(auto x : nums){
-            if(sum + x > mid){
+    int cS(vector<int>& nums , int mid){
+        int count =1 , cSum = 0;
+        for(int i = 0;i<nums.size();i++){
+            if(nums[i]+cSum > mid){
                 count++;
-                sum = x;
+                cSum = nums[i];
             }else{
-            sum +=x;
+                cSum += nums[i];
             }
         }
         return count;
+
     }
     int splitArray(vector<int>& nums, int k) {
+        int ans =0;
         int l = *max_element(nums.begin(), nums.end());
-        int r = accumulate(nums.begin(),nums.end(), 0);
-        int ans=  0;
+        int r = accumulate(nums.begin(), nums.end(), 0);
         while(l<=r){
             int mid = l + (r-l)/2;
-            if(f(nums,mid)<=k){
+            if(cS(nums , mid) <=k){
                 ans = mid;
                 r = mid -1;
             }else{
@@ -26,5 +27,6 @@ public:
             }
         }
         return ans;
+    
     }
 };
