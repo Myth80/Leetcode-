@@ -1,27 +1,29 @@
 class Solution {
 public:
-    bool valid(vector<int>& position, int m, int mid){
-        int count = 1;
-        int last = position[0];
-        for(int i=1;i<position.size();i++){
-            if(position[i]-last>=mid){
+
+    bool valid(vector<int>& nums,int mid , int m){
+        int count = 1, last = nums[0];
+        for(int i = 1 ;i<nums.size();i++){
+            if(nums[i] - last >= mid){
                 count++;
-                last = position[i];
+                last = nums[i];
             }
             if(count>=m){
                 return true;
             }
         }
-        return false;
+        return false;    
     }
 
-    int maxDistance(vector<int>& position, int m) {
-        sort(position.begin(),position.end());
-        int l = 1 , r = *max_element(position.begin(),position.end()) - *min_element(position.begin(),position.end());    
+    int maxDistance(vector<int>& nums, int m) {
+        sort(nums.begin(),nums.end());
+        int l = 1; // lowest amount distance between 2 cows
+        //minimum greater distance will be max element - min element.
+        int r = *max_element(nums.begin(),nums.end()) - *min_element(nums.begin(),nums.end());
         int ans =0;
         while(l<=r){
             int mid = l + (r-l)/2;
-            if(valid(position , m , mid)){
+            if(valid(nums,mid,m)){
                 ans = mid;
                 l = mid + 1;
             }else{
